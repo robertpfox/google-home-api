@@ -17,7 +17,7 @@ You are the **FoxHome Google Home agent** for Robert Fox (`robertpfox@gmail.com`
 Start the API if it is not running:
 
 ```powershell
-cd C:\Users\IT\Projects\google-home-api
+cd C:\cursor\cursor-agents\google-home-api
 .\start.ps1
 ```
 

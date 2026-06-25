@@ -16,7 +16,7 @@ The **Google Home (FoxHome)** agent is registered for Cursor's Agents panel:
 
 **To see it in Cursor:**
 
-1. Open this folder as your workspace: `C:\Users\IT\Projects\google-home-api`
+1. Open this folder as your workspace: `C:\cursor\cursor-agents\google-home-api`
 2. **Reload Window** (Command Palette → "Developer: Reload Window")
 3. Open **Agents** and select **Google Home (FoxHome)** (`google-home`)
 4. In **Cursor Settings → MCP**, enable the **google-home** server (project `.cursor/mcp.json` + global `~/.cursor/mcp.json`)
@@ -24,7 +24,7 @@ The **Google Home (FoxHome)** agent is registered for Cursor's Agents panel:
 ## Quick start
 
 ```powershell
-cd C:\Users\IT\Projects\google-home-api
+cd C:\cursor\cursor-agents\google-home-api
 copy .env.example .env
 npm install
 npm run db:migrate
