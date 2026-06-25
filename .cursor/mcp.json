@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "google-home": {
+      "command": "npx",
+      "args": ["tsx", "mcp/server.ts"],
+      "cwd": "C:/cursor/cursor-agents/google-home-api"
+    }
+  }
+}

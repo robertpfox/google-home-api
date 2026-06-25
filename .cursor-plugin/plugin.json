@@ -1,0 +1,12 @@
+{
+  "name": "foxhome-agents",
+  "displayName": "FoxHome Agents",
+  "version": "1.0.0",
+  "description": "FoxHome Google Home and OpenClaw+Grok bridge agents for Robert Fox's smart home and cross-agent automation.",
+  "author": {
+    "name": "Robert Fox"
+  },
+  "license": "MIT",
+  "agents": "./agents/",
+  "keywords": ["google-home", "smart-home", "foxhome", "openclaw", "grok", "automation"]
+}

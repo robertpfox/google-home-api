@@ -1,0 +1,33 @@
+{
+  "name": "google-home-api",
+  "version": "1.0.0",
+  "description": "REST API for FoxHome Google Home — syncs devices, automations, and settings into SQLite",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx watch src/index.ts",
+    "login": "tsx scripts/login.ts",
+    "sync": "tsx src/cli/sync.ts",
+    "seed": "tsx src/cli/seed.ts",
+    "mcp": "tsx mcp/server.ts",
+    "db:migrate": "tsx src/db/migrate.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "better-sqlite3": "^11.8.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "playwright": "^1.51.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.12",
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.13.10",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  }
+}
