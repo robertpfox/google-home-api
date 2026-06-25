@@ -5,3 +5,5 @@ data/*.db-*
 data/chrome-profile/
 .env
 *.log
+tmp-query-db.js
+.cursor/hooks/state/
